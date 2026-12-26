@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "lyndon-b-johnson",
+  "slug": "lyndon-b-johnson",
+  "short_slug": "johnson",
+  "bot_name": "Lyndon B. Johnson",
+  "thoth_card": "4 of Disks · Power",
+  "slot": "67",
+  "librarian_rank": 46,
+  "repo": "drewarrowood/lyndon-b-johnson",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 4031363,
+    "sha256": "3ccfe14e76cc374ff043b66069889967d0ef05bb7f7251846bd14ef270ca96f7",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "931c2785bbce9cd7f1d333fcc9c68cba3b2b28e30a10326d03340bd22bf7037a",
+    "WRITINGS.md": "b5352494ca4d87972196ab3f606ffb6af6910e1fd7c21ba655985dad8607a0b1",
+    "library/INDEX.json": "82c22057e8eaec2342beeaa601a18f6a9da096cd182d8078125aa5e6056d2c56",
+    "portrait/SOURCE.txt": "df6bca391a64d3b93466c455f524ccfd720e679bc6c720789d5487a580a36e12",
+    "portrait/avatar.gif": "3ccfe14e76cc374ff043b66069889967d0ef05bb7f7251846bd14ef270ca96f7",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "c3e7103b3b97bf4e25a5cd386a615e0727c3ef4b7f3f11aea0d3db5b9496ee56"
+  }
+}

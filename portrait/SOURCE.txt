@@ -1,0 +1,7 @@
+Persona: Lyndon B. Johnson
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 4031363
+SHA-256: 3ccfe14e76cc374ff043b66069889967d0ef05bb7f7251846bd14ef270ca96f7
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
